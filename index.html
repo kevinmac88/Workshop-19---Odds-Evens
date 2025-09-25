@@ -5,8 +5,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="index.css" />
     <script src="index.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&family=Lovers+Quarrel&family=Pacifico&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <div id="app"></div>
+    <h1>Kevin's Odds and Events</h1>
+    <div id="app">
+      <form>
+        <!-- need to assign id's to the input and each button to then use document.getElementById("id")-->
+
+        <label>Add a number to the bank!</label>
+        <input type="number" id="number" name="number" />
+        <button type="button" id="addBtn">Add number</button>
+        <button type="button" id="sortone">Sort 1</button>
+        <button type="button" id="sortall">Sort All</button>
+      </form>
+      <br /><br />
+
+      <!-- section is good for "thematically" grouped content AND screen readers to navigate  -->
+
+      <section>
+        <h2 class="banktext">Bank</h2>
+        <output id="bankbox"></output>
+      </section>
+      <br />
+      <section>
+        <h2>Odds</h2>
+        <output id="oddsbox"></output>
+      </section>
+      <br />
+      <section>
+        <h2>Evens</h2>
+        <output id="evensbox"></output>
+      </section>
+    </div>
+    <img src="./img/money.jpg" alt="Welcome to Kevin's Bank" id="myImage" />
   </body>
 </html>
